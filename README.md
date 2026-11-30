@@ -7,7 +7,7 @@ The player spins 3 reels, places a bet, and watches their balance update based o
 
 ![Slot Machine demo](images/slotmachine.jpg)
 
-Deployed Link -> dagmawitesfay.github.io/slot-machine/
+Deployed Link -> [dagmawitesfay.github.io/slot-machine/](https://dagmawitesfay.github.io/slot-machine/)
 
 ## Features
 
